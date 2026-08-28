@@ -1,6 +1,3 @@
-# Sabor Express - Versão Orientada a Objetos com SQLite
-# Sistema de cadastro e gerenciamento de restaurantes
-
 import os
 import sqlite3
 
